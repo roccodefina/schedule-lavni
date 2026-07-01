@@ -1,0 +1,34 @@
+[
+  {
+    "conversationId": "tw_001",
+    "source": "twilio",
+    "type": "text",
+    "date": "2026-05-08",
+    "participants": ["Emily Chen", "Lavni Reminders"],
+    "messages": [
+      { "from": "Lavni Reminders", "at": "2026-05-08T08:00:00", "text": "Reminder: you have a session with Carol Adams on Tuesday, May 12 at 3:00 PM ET. Reply YES to confirm." },
+      { "from": "Emily Chen", "at": "2026-05-08T08:14:00", "text": "Yes, confirmed for Tuesday at 3. Thank you!" }
+    ]
+  },
+  {
+    "conversationId": "tw_002",
+    "source": "twilio",
+    "type": "text",
+    "date": "2026-05-08",
+    "participants": ["John Smith", "Lavni Reminders"],
+    "messages": [
+      { "from": "Lavni Reminders", "at": "2026-05-08T08:01:00", "text": "Here is your session link for your upcoming appointment." },
+      { "from": "John Smith", "at": "2026-05-08T09:05:00", "text": "Actually can we do a different time? Maybe Thursday morning instead?" }
+    ]
+  },
+  {
+    "conversationId": "tw_003",
+    "source": "twilio",
+    "type": "text",
+    "date": "2026-05-08",
+    "participants": ["Robert Johnson", "Lavni Reminders"],
+    "messages": [
+      { "from": "Robert Johnson", "at": "2026-05-08T10:22:00", "text": "STOP" }
+    ]
+  }
+]

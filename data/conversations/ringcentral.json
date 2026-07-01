@@ -1,0 +1,45 @@
+[
+  {
+    "conversationId": "rc_001",
+    "source": "ringcentral",
+    "type": "text",
+    "date": "2026-05-04",
+    "participants": ["John Smith", "Lavni Support"],
+    "messages": [
+      { "from": "John Smith", "at": "2026-05-04T09:12:00", "text": "Hi, could I set up a session with Ms. Carol next Tuesday at 2? Afternoons are best for me." },
+      { "from": "Lavni Support", "at": "2026-05-04T09:20:00", "text": "Thanks John, let me check Carol's availability and get back to you." }
+    ]
+  },
+  {
+    "conversationId": "rc_002",
+    "source": "ringcentral",
+    "type": "call_transcript",
+    "date": "2026-05-04",
+    "participants": ["Robert Johnson", "Lavni Support"],
+    "messages": [
+      { "from": "Robert Johnson", "at": "2026-05-04T11:03:00", "text": "Yeah, hi, um, I think I have something on the calendar but I need to move it. The, uh, the one I had coming up doesn't work anymore." },
+      { "from": "Lavni Support", "at": "2026-05-04T11:04:00", "text": "No problem Robert, I can help you reschedule. What day works better?" },
+      { "from": "Robert Johnson", "at": "2026-05-04T11:04:30", "text": "Maybe later in the week? I'm not totally sure yet, I'll have to check my shifts." }
+    ]
+  },
+  {
+    "conversationId": "rc_003",
+    "source": "ringcentral",
+    "type": "text",
+    "date": "2026-05-04",
+    "participants": ["Maria Garcia", "Lavni Support"],
+    "messages": [
+      { "from": "Maria Garcia", "at": "2026-05-04T14:40:00", "text": "I'm so sorry but I have to cancel my appointment this week, something came up at work." }
+    ]
+  },
+  {
+    "conversationId": "rc_004",
+    "source": "ringcentral",
+    "type": "text",
+    "date": "2026-05-04",
+    "participants": ["Unknown Caller", "Lavni Support"],
+    "messages": [
+      { "from": "Unknown Caller", "at": "2026-05-04T16:15:00", "text": "Thank you so much for the help today, really appreciate it!" }
+    ]
+  }
+]

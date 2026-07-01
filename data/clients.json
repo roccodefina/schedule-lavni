@@ -1,0 +1,42 @@
+[
+  {
+    "clientId": "c_001",
+    "firstName": "John",
+    "lastName": "Smith",
+    "assignedTherapistId": "t_carol",
+    "timezone": "America/New_York",
+    "phone": "+15551230001"
+  },
+  {
+    "clientId": "c_002",
+    "firstName": "Maria",
+    "lastName": "Garcia",
+    "assignedTherapistId": "t_david_lee",
+    "timezone": "America/New_York",
+    "phone": "+15551230002"
+  },
+  {
+    "clientId": "c_003",
+    "firstName": "Emily",
+    "lastName": "Chen",
+    "assignedTherapistId": "t_carol",
+    "timezone": "America/New_York",
+    "phone": "+15551230003"
+  },
+  {
+    "clientId": "c_004",
+    "firstName": "Robert",
+    "lastName": "Johnson",
+    "assignedTherapistId": "t_david_lee",
+    "timezone": "America/New_York",
+    "phone": "+15551230004"
+  },
+  {
+    "clientId": "c_005",
+    "firstName": "John",
+    "lastName": "Sanders",
+    "assignedTherapistId": "t_david_kim",
+    "timezone": "America/New_York",
+    "phone": "+15551230005"
+  }
+]

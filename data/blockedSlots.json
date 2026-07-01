@@ -1,0 +1,16 @@
+[
+  {
+    "blockId": "blk_001",
+    "therapistId": "t_carol",
+    "start": "2026-05-12T10:00:00",
+    "durationMinutes": 60,
+    "reason": "Clinical supervision"
+  },
+  {
+    "blockId": "blk_002",
+    "therapistId": "t_david_lee",
+    "start": "2026-05-13T13:00:00",
+    "durationMinutes": 60,
+    "reason": "Lunch"
+  }
+]

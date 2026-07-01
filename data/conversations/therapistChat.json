@@ -1,0 +1,23 @@
+[
+  {
+    "conversationId": "ch_001",
+    "source": "therapist_chat",
+    "type": "chat",
+    "date": "2026-05-08",
+    "participants": ["Emily Chen", "Carol Adams"],
+    "messages": [
+      { "from": "Emily Chen", "at": "2026-05-08T12:30:00", "text": "Hi Carol, this week has been rough. Could we add an extra session next week? Maybe Friday if you have room?" },
+      { "from": "Carol Adams", "at": "2026-05-08T12:45:00", "text": "Of course, Emily. Let me have the team find a Friday slot for us." }
+    ]
+  },
+  {
+    "conversationId": "ch_002",
+    "source": "therapist_chat",
+    "type": "chat",
+    "date": "2026-05-08",
+    "participants": ["Maria Garcia", "David Lee"],
+    "messages": [
+      { "from": "Maria Garcia", "at": "2026-05-08T15:10:00", "text": "David, I won't be able to make our Wednesday session. I need to cancel it." }
+    ]
+  }
+]

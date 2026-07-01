@@ -1,0 +1,20 @@
+[
+  {
+    "appointmentId": "appt_1001",
+    "clientId": "c_003",
+    "therapistId": "t_carol",
+    "start": "2026-05-12T15:00:00",
+    "durationMinutes": 60,
+    "status": "scheduled",
+    "source": "portal"
+  },
+  {
+    "appointmentId": "appt_1002",
+    "clientId": "c_002",
+    "therapistId": "t_david_lee",
+    "start": "2026-05-13T11:00:00",
+    "durationMinutes": 60,
+    "status": "scheduled",
+    "source": "ringcentral"
+  }
+]

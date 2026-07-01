@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lavni Scheduling Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <h1>Scheduling Assistant</h1>
+          <span class="sub">Lavni · internal admin console</span>
+        </div>
+      </div>
+      <div class="status" id="status">
+        <div class="status-item"><span class="k">Mock&nbsp;now</span><span class="v" id="mockNow">—</span></div>
+        <div class="status-item"><span class="k">NLU</span><span class="v" id="engine">—</span></div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <section class="chat" aria-label="Conversation with the assistant">
+        <div class="thread" id="thread"></div>
+
+        <div class="composer">
+          <div class="chips" id="chips"></div>
+          <div class="inputrow">
+            <textarea id="input" rows="1" placeholder="Message the assistant — e.g. Schedule John Smith with Carol next Tuesday at 2 PM"></textarea>
+            <button id="send" class="send">Send</button>
+          </div>
+          <p class="disclaimer">The assistant talks only to the admin team. It never messages clients or joins client channels.</p>
+        </div>
+      </section>
+
+      <aside class="panel" aria-label="Live world state">
+        <div class="panel-block">
+          <h2>Appointments</h2>
+          <div id="appointments" class="list"></div>
+        </div>
+        <div class="panel-block">
+          <h2>Pending approvals</h2>
+          <div id="approvals" class="list"></div>
+        </div>
+        <div class="panel-block">
+          <h2>Roster</h2>
+          <div id="roster" class="list roster"></div>
+        </div>
+        <div class="panel-block">
+          <h2>Audit log</h2>
+          <div id="audit" class="list audit"></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
